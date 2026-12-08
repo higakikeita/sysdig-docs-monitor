@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T04:46:28.456816",
+  "timestamp": "2026-12-08T08:44:22.601740",
   "rss_feeds": {
     "agent": [],
     "serverless": [],
@@ -11,7 +11,7 @@
   "web_pages": {
     "host_shield": {
       "url": "https://docs.sysdig.com/en/release-notes/linux-host-shield-release-notes/",
-      "fetched_at": "2026-12-07T04:46:36.068751",
+      "fetched_at": "2026-12-08T08:44:30.358998",
       "content_hash": "4ebaa62ec4b6328d9568676dcd6878fba4bf329cf2588dd2a563fe92a68adb16",
       "headings": [
         {
@@ -59,7 +59,7 @@
     },
     "deprecation": {
       "url": "https://docs.sysdig.com/en/deprecation/",
-      "fetched_at": "2026-12-07T04:46:37.375926",
+      "fetched_at": "2026-12-08T08:44:31.781889",
       "content_hash": "b1b05242d618682b86fd57ba1e14202e88f49c5eb5b122e7da2f45f8bf9162c9",
       "headings": [
         {
