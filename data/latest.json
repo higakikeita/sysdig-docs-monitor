@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T03:37:19.085372",
+  "timestamp": "2026-12-18T02:51:19.653126",
   "rss_feeds": {
     "agent": [],
     "serverless": [],
@@ -11,12 +11,28 @@
   "web_pages": {
     "host_shield": {
       "url": "https://docs.sysdig.com/en/release-notes/linux-host-shield-release-notes/",
-      "fetched_at": "2026-12-17T03:37:27.066677",
-      "content_hash": "4ebaa62ec4b6328d9568676dcd6878fba4bf329cf2588dd2a563fe92a68adb16",
+      "fetched_at": "2026-12-18T02:51:27.624386",
+      "content_hash": "3cf6cf9771a523580f91d9e229606c816d04a09ea6ea08a052608f4ae10fdef9",
       "headings": [
         {
           "level": "h1",
           "text": "Host Shield for Linux Release Notes"
+        },
+        {
+          "level": "h2",
+          "text": "14.9.1 December 17, 2026"
+        },
+        {
+          "level": "h3",
+          "text": "Enhancements"
+        },
+        {
+          "level": "h3",
+          "text": "Defect Fixes"
+        },
+        {
+          "level": "h3",
+          "text": "Vulnerability Fixes"
         },
         {
           "level": "h2",
@@ -37,29 +53,13 @@
         {
           "level": "h2",
           "text": "14.8.4 November 20, 2026"
-        },
-        {
-          "level": "h3",
-          "text": "Vulnerability Fixes"
-        },
-        {
-          "level": "h3",
-          "text": "Known Issues"
-        },
-        {
-          "level": "h2",
-          "text": "14.8.3 October 23, 2026"
-        },
-        {
-          "level": "h3",
-          "text": "Enhancements"
         }
       ],
-      "text_preview": "RSS\nDocumentation\nRelease Notes\nHost Shield for Linux\nHost Shield for Linux Release Notes\nWelcome to the release notes for Sysdig Host Shield for Linux.\nDeprecation Notice\nSupport Ending\nStarting with version\n14.3.0\n,\nLegacy eBPF\nis deprecated and it will be unsupported after\nDecember 4, 2026\n.\nFuture releases will\nno longer introduce new features\nfor Legacy eBPF.\nTo ensure continued feature support and compatibility, we strongly recommend migrating to:\nUniversal eBPF\n, or\nKernel Module\non environments running kernels older than version 5.8\nFor more information, see the full\nDrivers documentation\n.\nSecure Mode\nis now deprecated and will be permanently retired on December 4, 2026.\nTo ensure continued support and benefit from improved performance, migrate to\nSecure_Light\nmode. This mode offers enhanced efficiency and is the long-term supported option moving forward.\nSee the\ndeprecation policy\nfor more details.\n14.9.0 December 02, 2026\nSupported\nshield\nchart version:\n1.59.0\nSupported\nsysd"
+      "text_preview": "RSS\nDocumentation\nRelease Notes\nHost Shield for Linux\nHost Shield for Linux Release Notes\nWelcome to the release notes for Sysdig Host Shield for Linux.\nDeprecation Notice\nSupport Ending\nStarting with version\n14.3.0\n,\nLegacy eBPF\nis deprecated and it will be unsupported after\nDecember 4, 2026\n.\nFuture releases will\nno longer introduce new features\nfor Legacy eBPF.\nTo ensure continued feature support and compatibility, we strongly recommend migrating to:\nUniversal eBPF\n, or\nKernel Module\non environments running kernels older than version 5.8\nFor more information, see the full\nDrivers documentation\n.\nSecure Mode\nis now deprecated and will be permanently retired on December 4, 2026.\nTo ensure continued support and benefit from improved performance, migrate to\nSecure_Light\nmode. This mode offers enhanced efficiency and is the long-term supported option moving forward.\nSee the\ndeprecation policy\nfor more details.\n14.9.1 December 17, 2026\nSupported\nshield\nchart version:\n1.59.1\nSupported\nsysd"
     },
     "deprecation": {
       "url": "https://docs.sysdig.com/en/deprecation/",
-      "fetched_at": "2026-12-17T03:37:28.435597",
+      "fetched_at": "2026-12-18T02:51:29.052219",
       "content_hash": "d84e3f75304b44ded9408b70c065bf6855554dc8e264f6083950bd8c192ebc39",
       "headings": [
         {
